@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Me | Strengths & Weaknesses</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+        min-height: 100vh;
+        background: linear-gradient(135deg, #1f1c2c, #928dab);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 40px;
+    }
+
+    .wrapper {
+        max-width: 1000px;
+        width: 100%;
+        text-align: center;
+    }
+
+    h1 {
+        color: #ffffff;
+        margin-bottom: 40px;
+        font-size: 3rem;
+        letter-spacing: 1px;
+    }
+
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.12);
+        backdrop-filter: blur(12px);
+        border-radius: 20px;
+        padding: 30px;
+        color: #ffffff;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        text-align: left;
+    }
+
+    .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    }
+
+    .card h2 {
+        margin-bottom: 20px;
+        font-size: 1.8rem;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .strengths h2::before {
+        content: "💪";
+    }
+
+    .weaknesses h2::before {
+        content: "⚠️";
+    }
+
+    .card ul {
+        list-style: none;
+    }
+
+    .card li {
+        margin-bottom: 15px;
+        line-height: 1.7;
+        font-size: 0.95rem;
+    }
+
+    .card li strong {
+        color: #ffd369;
+    }
+
+    .button-container {
+        margin-top: 50px;
+    }
+
+    .button {
+        display: inline-block;
+        padding: 14px 36px;
+        border-radius: 30px;
+        background: linear-gradient(135deg, #ffd369, #ff9f45);
+        color: #1f1c2c;
+        text-decoration: none;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .button:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+    }
+
+    footer {
+        margin-top: 30px;
+        color: #e0e0e0;
+        font-size: 0.9rem;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+    <h1>Who I Am</h1>
+
+    <div class="cards">
+        <div class="card strengths">
+            <h2>Strengths</h2>
+            <ul>
+                <li><strong>Adaptable:</strong> I adjust quickly to new environments and challenges.</li>
+                <li><strong>Reliable:</strong> I take ownership of my responsibilities and deliver results.</li>
+                <li><strong>Creative Thinking:</strong> I enjoy solving problems with fresh ideas.</li>
+                <li><strong>Strong Communication:</strong> I communicate clearly with teams and clients.</li>
+            </ul>
+        </div>
+
+        <div class="card weaknesses">
+            <h2>Weaknesses</h2>
+            <ul>
+                <li><strong>Overthinking:</strong> I sometimes analyze too deeply, but I’m learning to trust my instincts.</li>
+                <li><strong>Perfectionism:</strong> I aim for high standards while improving time efficiency.</li>
+                <li><strong>Public Speaking:</strong> I’m building confidence through continuous practice.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="button-container">
+        <a href="contact.html" class="button">My Contact</a>
+    </div>
+
+</div>
+
+</body>
+</html>
+
